@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Time and Project Management for Freelancers | Mini course, US$7</title>
+<meta name="description" content="A 30-minute mini course for freelancers in Ireland: plan a project from brief to final version, then organise the week with simple planning and prioritising methods. Slides with speaker notes, worksheet, one-page summary and four slide decks as PDFs.">
+<meta name="theme-color" content="#12463c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="IE Freelancer Tools">
+<meta property="og:title" content="Time and Project Management for Freelancers: Take Control of Your Work in 30 Minutes">
+<meta property="og:description" content="A short, practical mini course for freelancers in Ireland. Project planning, time management, and a worksheet you can apply to your next project. US$ 7, one payment.">
+<meta property="og:locale" content="en_IE">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Time and Project Management for Freelancers — mini course">
+<meta name="twitter:description" content="Plan a project from brief to final version and organise your week. 30-minute mini course for freelancers in Ireland. US$ 7.">
+<style>
+  :root{
+    --ink:#152521;
+    --ink-soft:#3f5450;
+    --paper:#fbfaf7;
+    --card:#ffffff;
+    --line:#dcd8cd;
+    --line-soft:#eae6dc;
+    --accent:#12463c;
+    --accent-hover:#0b332c;
+    --accent-soft:#e7efe9;
+    --warm:#8a5a2b;
+    --warm-soft:#f7efe3;
+    --radius:14px;
+    --shadow:0 1px 2px rgba(21,37,33,.05), 0 10px 30px -18px rgba(21,37,33,.35);
+    --maxw:68rem;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+    font-size:1.0625rem;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  img,svg{max-width:100%;height:auto;display:block}
+  h1,h2,h3,h4{line-height:1.2;letter-spacing:-.015em;margin:0 0 .5em;font-weight:650}
+  h1{font-size:clamp(1.85rem,4.6vw,3rem);letter-spacing:-.03em}
+  h2{font-size:clamp(1.4rem,3vw,2rem)}
+  h3{font-size:1.1rem}
+  p{margin:0 0 1em}
+  a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+  a:hover{color:var(--accent-hover)}
+  :focus-visible{outline:3px solid #0b332c;outline-offset:3px;border-radius:4px}
+  .wrap{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:clamp(1.1rem,4vw,2.5rem)}
+  .skip{
+    position:absolute;left:1rem;top:-3rem;z-index:20;background:var(--accent);color:#fff;
+    padding:.6rem 1rem;border-radius:0 0 8px 8px;text-decoration:none;transition:top .15s ease;
+  }
+  .skip:focus{top:0;color:#fff}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);margin:0 0 .9rem;
+  }
+  .muted{color:var(--ink-soft)}
+
+  /* Header */
+  .site-header{
+    border-bottom:1px solid var(--line-soft);
+    background:rgba(251,250,247,.94);
+    position:sticky;top:0;z-index:10;
+    backdrop-filter:saturate(1.2) blur(6px);
+  }
+  .site-header .wrap{
+    display:flex;align-items:center;justify-content:space-between;gap:1rem;
+    min-height:4rem;flex-wrap:wrap;
+  }
+  .brand{
+    display:inline-flex;align-items:center;gap:.6rem;
+    font-weight:700;letter-spacing:-.02em;color:var(--ink);text-decoration:none;font-size:1rem;
+  }
+  .brand .mark{
+    width:1.65rem;height:1.65rem;border-radius:6px;background:var(--accent);
+    display:grid;place-items:center;flex:0 0 auto;
+  }
+  .brand .mark svg{width:.95rem;height:.95rem}
+  .site-nav{display:flex;align-items:center;gap:1.1rem;flex-wrap:wrap}
+  .site-nav a{font-size:.95rem;font-weight:600;text-decoration:none;color:var(--ink-soft)}
+  .site-nav a:hover{color:var(--accent);text-decoration:underline}
+  .site-nav .nav-price{font-variant-numeric:tabular-nums;color:var(--accent);font-weight:700}
+
+  /* Hero */
+  .hero{padding:clamp(2.2rem,5vw,4.2rem) 0 clamp(2rem,4vw,3.4rem)}
+  .hero-grid{display:grid;gap:clamp(1.8rem,4vw,3.2rem);align-items:start}
+  .badge{
+    display:inline-flex;align-items:center;gap:.5rem;background:var(--accent-soft);
+    color:#0f3d34;border:1px solid #cfdfd4;border-radius:999px;
+    padding:.35rem .8rem;font-size:.8rem;font-weight:650;letter-spacing:.01em;margin-bottom:1.1rem;
+  }
+  .badge .dot{width:.4rem;height:.4rem;border-radius:50%;background:#1d7a5f;flex:0 0 auto}
+  .hero h1{margin-bottom:.6rem}
+  .hero .product-sub{
+    font-size:clamp(1rem,2vw,1.12rem);color:var(--ink-soft);font-weight:500;margin-bottom:1.3rem;
+  }
+  .lede{font-size:clamp(1.02rem,2vw,1.16rem);color:var(--ink-soft);max-width:38rem}
+  .checks{list-style:none;padding:0;margin:1.4rem 0 1.6rem;display:grid;gap:.55rem}
+  .checks li{position:relative;padding-left:1.85rem;font-size:1rem}
+  .checks li::before{
+    content:"";position:absolute;left:0;top:.42em;width:1.05rem;height:1.05rem;border-radius:50%;
+    background:var(--accent-soft);
+    border:1px solid #b9d2c5;
+  }
+  .checks li::after{
+    content:"";position:absolute;left:.31rem;top:.62em;width:.42rem;height:.22rem;
+    border-left:2px solid var(--accent);border-bottom:2px solid var(--accent);
+    transform:rotate(-45deg);
+  }
+  .price-line{display:flex;align-items:baseline;gap:.6rem;flex-wrap:wrap;margin-bottom:.3rem}
+  .price{font-size:clamp(2rem,4vw,2.6rem);font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+  .price-note{font-size:.95rem;color:var(--ink-soft)}
+
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.55rem;
+    background:var(--accent);color:#fff;text-decoration:none;
+    font-weight:700;font-size:1.02rem;line-height:1.2;
+    padding:.95rem 1.5rem;border-radius:10px;border:2px solid var(--accent);
+    transition:background-color .16s ease,border-color .16s ease,transform .16s ease;
+    min-height:3rem;
+  }
+  .btn:hover{background:var(--accent-hover);border-color:var(--accent-hover);color:#fff}
+  .btn:active{transform:translateY(1px)}
+  .btn .arrow{font-size:1.1em;line-height:1}
+  .btn-block{width:100%}
+  .microcopy{font-size:.87rem;color:var(--ink-soft);margin-top:.7rem;max-width:34rem}
+
+  /* Hero card */
+  .hero-card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow);padding:clamp(1.1rem,3vw,1.6rem);
+  }
+  .hero-card .card-label{
+    font-size:.74rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--warm);
+    margin:0 0 .9rem;
+  }
+  .meta-list{list-style:none;margin:0;padding:0;display:grid;gap:.1rem}
+  .meta-list li{
+    display:flex;justify-content:space-between;gap:1rem;padding:.62rem 0;
+    border-bottom:1px solid var(--line-soft);font-size:.95rem;
+  }
+  .meta-list li:last-child{border-bottom:0;padding-bottom:0}
+  .meta-list dt,.meta-list .k{color:var(--ink-soft)}
+  .meta-list .v{font-weight:600;text-align:right}
+  .hero-card .card-foot{margin:.9rem 0 0;font-size:.85rem;color:var(--ink-soft)}
+
+  /* Sections */
+  section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+  .section-tight{padding:clamp(1.6rem,4vw,2.6rem) 0}
+  .section-head{max-width:44rem;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+  .section-head p:last-child{margin-bottom:0}
+  .rule{height:1px;background:var(--line-soft);border:0;margin:0}
+
+  /* Identification */
+  .sit-grid{display:grid;gap:.9rem;grid-template-columns:1fr}
+  .sit{
+    background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.15rem;
+  }
+  .sit p{margin:0;font-size:.98rem}
+  .sit p strong{display:block;margin-bottom:.15rem}
+
+  /* Modules */
+  .module{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(1.15rem,3vw,1.75rem);margin-bottom:1rem;
+  }
+  .module-head{display:flex;gap:.9rem;align-items:flex-start;margin-bottom:.4rem}
+  .module-num{
+    flex:0 0 auto;width:2.1rem;height:2.1rem;border-radius:8px;background:var(--accent);color:#fff;
+    display:grid;place-items:center;font-weight:700;font-size:.95rem;font-variant-numeric:tabular-nums;
+  }
+  .module h3{margin:0;font-size:1.16rem}
+  .module .module-time{font-size:.85rem;color:var(--ink-soft);margin:.1rem 0 0}
+  .module > p{color:var(--ink-soft);font-size:.97rem}
+  .topics{list-style:none;margin:.9rem 0 0;padding:0;display:grid;gap:.55rem}
+  .topics li{
+    display:grid;grid-template-columns:1.15rem 1fr;gap:.6rem;font-size:.96rem;
+    padding-top:.55rem;border-top:1px dashed var(--line-soft);
+  }
+  .topics li:first-child{border-top:0;padding-top:0}
+  .topics li .tick{
+    width:1.15rem;height:1.15rem;margin-top:.22rem;border-radius:4px;background:var(--accent-soft);
+    border:1px solid #c3d8cb;position:relative;
+  }
+  .topics li .tick::after{
+    content:"";position:absolute;left:.3rem;top:.26rem;width:.45rem;height:.24rem;
+    border-left:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(-45deg);
+  }
+  .topics b{font-weight:650}
+
+  /* Framework diagrams */
+  .fw-grid{display:grid;gap:1rem}
+  .fw-card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.15rem;overflow:hidden;
+  }
+  .fw-card h3{margin:0 0 .2rem;font-size:1rem}
+  .fw-card .fw-sub{margin:0 0 1rem;font-size:.86rem;color:var(--ink-soft)}
+  .flow{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;list-style:none;margin:0;padding:0}
+  .flow li{
+    font-size:.78rem;font-weight:650;padding:.4rem .6rem;border-radius:6px;
+    background:var(--accent-soft);color:#123f36;border:1px solid #cadfd2;white-space:nowrap;
+  }
+  .flow li.flow-end{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .flow .sep{color:#9aab9f;font-weight:400;font-size:.8rem}
+  .matrix{display:grid;grid-template-columns:1fr 1fr;gap:.45rem;margin-top:.2rem}
+  .quad{border:1px solid var(--line);border-radius:9px;padding:.7rem .75rem;background:#fcfbf8;min-height:5.6rem}
+  .quad h4{margin:0 0 .2rem;font-size:.8rem;letter-spacing:.02em;text-transform:uppercase;color:var(--warm)}
+  .quad p{margin:0;font-size:.82rem;color:var(--ink-soft);line-height:1.45}
+  .quad.is-do{background:var(--accent-soft);border-color:#c3d8cb}
+  .quad.is-do h4{color:#12463c}
+  .week{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+  .week li{
+    display:grid;grid-template-columns:5.4rem 1fr;gap:.6rem;align-items:start;
+    font-size:.84rem;padding:.45rem .55rem;border-radius:7px;background:#fcfbf8;border:1px solid var(--line-soft);
+  }
+  .week .day{font-weight:700;font-size:.78rem;letter-spacing:.02em;text-transform:uppercase;color:var(--accent)}
+  .week .what{color:var(--ink-soft)}
+  .fw-note{font-size:.8rem;color:var(--ink-soft);margin:.9rem 0 0}
+
+  /* Included */
+  .inc-grid{display:grid;gap:.85rem;grid-template-columns:1fr}
+  .inc{
+    background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem 1.05rem;
+    display:grid;grid-template-columns:auto 1fr;gap:.8rem;align-items:start;
+  }
+  .inc .ico{
+    width:2.1rem;height:2.1rem;border-radius:7px;background:var(--warm-soft);color:var(--warm);
+    display:grid;place-items:center;flex:0 0 auto;
+  }
+  .inc .ico svg{width:1.05rem;height:1.05rem}
+  .inc h3{margin:0 0 .15rem;font-size:.99rem}
+  .inc p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+  .inc .tag{
+    display:inline-block;margin-top:.4rem;font-size:.72rem;font-weight:700;letter-spacing:.06em;
+    text-transform:uppercase;color:#3c6157;
+  }
+  .inc-foot{
+    margin-top:1.1rem;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);
+    border-radius:10px;padding:1rem 1.1rem;
+  }
+  .inc-foot p{margin:0;font-size:.93rem}
+
+  /* For / not for */
+  .fit-grid{display:grid;gap:1rem}
+  .fit{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.25rem}
+  .fit h3{display:flex;align-items:center;gap:.5rem;font-size:1.02rem;margin-bottom:.7rem}
+  .fit h3 .pill{
+    font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+    padding:.2rem .5rem;border-radius:999px;background:var(--accent-soft);color:#12463c;
+  }
+  .fit.is-not h3 .pill{background:#f1ece1;color:#6d5327}
+  .fit ul{margin:0;padding-left:1.15rem;display:grid;gap:.5rem;font-size:.94rem}
+  .fit ul li::marker{color:#8fa89c}
+
+  /* Access steps */
+  .steps{list-style:none;margin:0;padding:0;counter-reset:s;display:grid;gap:.85rem}
+  .steps li{
+    counter-increment:s;position:relative;padding:1rem 1.1rem 1rem 3.2rem;
+    background:var(--card);border:1px solid var(--line);border-radius:12px;
+  }
+  .steps li::before{
+    content:counter(s);position:absolute;left:1rem;top:1rem;width:1.6rem;height:1.6rem;border-radius:50%;
+    background:var(--accent);color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:700;
+  }
+  .steps h3{margin:0 0 .15rem;font-size:.99rem}
+  .steps p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+  /* Offer */
+  .offer{
+    background:var(--accent);color:#f3f7f4;border-radius:18px;padding:clamp(1.5rem,4vw,2.8rem);
+    position:relative;overflow:hidden;
+  }
+  .offer::after{
+    content:"";position:absolute;right:-6rem;top:-6rem;width:18rem;height:18rem;border-radius:50%;
+    background:rgba(255,255,255,.06);
+  }
+  .offer .eyebrow{color:#bfe0cf}
+  .offer h2{color:#fff;margin-bottom:.5rem}
+  .offer p{color:#d9e8e1}
+  .offer .offer-grid{display:grid;gap:1.6rem;position:relative;z-index:1}
+  .offer .offer-list{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.95rem}
+  .offer .offer-list li{padding-left:1.5rem;position:relative;color:#e3efe9}
+  .offer .offer-list li::before{content:"—";position:absolute;left:0;color:#9ecdb8}
+  .offer-box{
+    background:#fff;color:var(--ink);border-radius:12px;padding:1.3rem;
+    align-self:start;
+  }
+  .offer-box .price{color:var(--ink)}
+  .offer-box .price-note{color:var(--ink-soft)}
+  .offer-box .tax{font-size:.8rem;color:var(--ink-soft);margin:.4rem 0 1rem}
+  .offer-box .btn{background:var(--accent);border-color:var(--accent);color:#fff}
+  .offer-box .btn:hover{background:var(--accent-hover);border-color:var(--accent-hover)}
+  .offer-box .after{font-size:.8rem;color:var(--ink-soft);margin:.7rem 0 0;text-align:center}
+
+  /* Optional add-ons */
+  .addon-grid{display:grid;gap:.85rem}
+  .addon{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.15rem}
+  .addon .addon-top{display:flex;justify-content:space-between;gap:.8rem;align-items:baseline;margin-bottom:.35rem}
+  .addon h3{margin:0;font-size:1rem}
+  .addon .addon-price{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;font-size:.95rem}
+  .addon .addon-stage{font-size:.74rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--warm);margin:0 0 .4rem}
+  .addon p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+  .addon-note{
+    margin-top:1rem;font-size:.88rem;color:var(--ink-soft);
+    background:var(--warm-soft);border:1px solid #ecdfc9;border-radius:10px;padding:.85rem 1rem;
+  }
+  .addon-note p{margin:0}
+
+  /* FAQ */
+  .faq{display:grid;gap:.6rem;max-width:52rem}
+  .faq details{
+    background:var(--card);border:1px solid var(--line);border-radius:10px;padding:0;
+    transition:border-color .15s ease;
+  }
+  .faq details[open]{border-color:#bcd0c4}
+  .faq summary{
+    cursor:pointer;list-style:none;padding:.95rem 2.6rem .95rem 1.05rem;position:relative;
+    font-weight:650;font-size:.97rem;
+  }
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{
+    content:"";position:absolute;right:1.1rem;top:1.35rem;width:.5rem;height:.5rem;
+    border-right:2px solid var(--accent);border-bottom:2px solid var(--accent);
+    transform:rotate(45deg);transition:transform .15s ease;
+  }
+  .faq details[open] summary::after{transform:rotate(-135deg);top:1.5rem}
+  .faq summary:hover{color:var(--accent)}
+  .faq .answer{padding:0 1.05rem 1rem;font-size:.93rem;color:var(--ink-soft)}
+  .faq .answer p:last-child{margin-bottom:0}
+
+  /* Footer */
+  .site-footer{
+    border-top:1px solid var(--line);background:#f4f2ec;
+    padding:clamp(1.8rem,4vw,2.8rem) 0 2rem;font-size:.88rem;color:var(--ink-soft);
+  }
+  .foot-grid{display:grid;gap:1.6rem;margin-bottom:1.6rem}
+  .foot-grid h2{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);margin-bottom:.6rem}
+  .foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem}
+  .foot-grid a{color:var(--ink-soft);text-decoration:underline;text-decoration-color:#b6b2a4}
+  .foot-grid a:hover{color:var(--accent)}
+  .legal{border-top:1px solid #e0dbcf;padding-top:1.2rem;display:grid;gap:.5rem}
+  .legal p{margin:0;font-size:.82rem}
+  .legal .placeholder{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.78rem}
+
+  /* Layout breakpoints */
+  @media (min-width:40rem){
+    .sit-grid{grid-template-columns:1fr 1fr}
+    .inc-grid{grid-template-columns:1fr 1fr}
+    .addon-grid{grid-template-columns:1fr 1fr}
+    .fit-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (min-width:56rem){
+    .hero-grid{grid-template-columns:minmax(0,1.35fr) minmax(17rem,.75fr)}
+    .fw-grid{grid-template-columns:1.15fr 1fr 1fr;align-items:start}
+    .offer .offer-grid{grid-template-columns:minmax(0,1.3fr) minmax(16rem,.7fr)}
+    .foot-grid{grid-template-columns:1.4fr 1fr 1fr}
+    .addon-grid{grid-template-columns:repeat(3,1fr)}
+    .steps{grid-template-columns:1fr 1fr}
+    .steps li:last-child{grid-column:1 / -1}
+  }
+  @media (min-width:64rem){
+    .inc-grid{grid-template-columns:repeat(3,1fr)}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
+  }
+  @media print{
+    .site-header,.btn,.offer{box-shadow:none}
+    .faq details{break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h10M4 18h13"/></svg>
+      </span>
+      IE Freelancer Tools
+    </a>
+    <nav class="site-nav" aria-label="Page sections">
+      <a href="#included">What's included</a>
+      <a href="#price">Price</a>
+      <a class="nav-price" href="https://pay.cakto.com.br/pd6neus_1421349" rel="nofollow noopener">US$ 7</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- 1. HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="badge"><span class="dot" aria-hidden="true"></span> Mini course · For freelancers in Ireland</p>
+          <h1 id="hero-title">Time and Project Management for Freelancers</h1>
+          <p class="product-sub">Take Control of Your Work in 30 Minutes</p>
+          <p class="lede">Three clients, four open threads, a revision request that arrived on Friday evening, and a week that dissolved before Wednesday. This short course is a working method for that week: how to scope a project properly before it starts, and how to lay the week out so the work actually fits.</p>
+
+          <ul class="checks">
+            <li>A repeatable project plan: deliverables, steps, time estimates with buffers, dependencies and revision rounds.</li>
+            <li>Two prioritising tools applied to real freelancer situations, not abstract theory.</li>
+            <li>A weekly planning ritual with focus blocks, a midweek check and a Friday review.</li>
+            <li>A worksheet to fill in for a project you already have open.</li>
+          </ul>
+
+          <div class="price-line">
+            <span class="price">US$ 7</span>
+            <span class="price-note">one payment</span>
+          </div>
+          <p style="margin-bottom:1.1rem">
+            <a class="btn" href="https://pay.cakto.com.br/pd6neus_1421349" rel="nofollow noopener">Get the mini course <span class="arrow" aria-hidden="true">→</span></a>
+          </p>
+          <p class="microcopy">One payment. PDF materials in the Cakto member area.</p>
+        </div>
+
+        <aside class="hero-card" aria-label="Course at a glance">
+          <p class="card-label">At a glance</p>
+          <ul class="meta-list">
+            <li><span class="k">Format</span><span class="v">Slides with speaker notes</span></li>
+            <li><span class="k">Study time</span><span class="v">About 30 minutes</span></li>
+            <li><span class="k">Materials</span><span class="v">PDF, downloadable</span></li>
+            <li><span class="k">Delivery</span><span class="v">Cakto Members V3</span></li>
+            <li><span class="k">Access</span><span class="v">After payment clears</span></li>
+            <li><span class="k">Price</span><span class="v">US$ 7, once</span></li>
+          </ul>
+          <p class="card-foot">Plus a worksheet and a one-page summary you can apply the same week.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <!-- 2. IDENTIFICATION -->
+  <section aria-labelledby="identify-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">The week this is built for</p>
+        <h2 id="identify-title">If any of these sound familiar, the material will land</h2>
+        <p class="muted">None of this is unusual for a freelancer working on their own. The course does not diagnose anything. It gives you a structure to put around the work.</p>
+      </div>
+      <div class="sit-grid">
+        <div class="sit">
+          <p><strong>Scope arrives late.</strong> You quoted for a “simple” page or logo, and the brief keeps expanding after the first draft.</p>
+        </div>
+        <div class="sit">
+          <p><strong>Estimates are guesses.</strong> You said two weeks, it took five, and you cannot point to where the time went.</p>
+        </div>
+        <div class="sit">
+          <p><strong>Revisions have no edges.</strong> Feedback arrives in three separate emails, two of them contradictory, and nobody agreed how many rounds were included.</p>
+        </div>
+        <div class="sit">
+          <p><strong>Everything feels urgent.</strong> Client messages, invoicing, your own admin and the actual project work all compete for the same morning.</p>
+        </div>
+        <div class="sit">
+          <p><strong>Dependencies stall you.</strong> You are waiting on logo files, logins or approval, and the project sits idle while you chase.</p>
+        </div>
+        <div class="sit">
+          <p><strong>The week has no shape.</strong> Monday starts with email, Friday ends with whatever was loudest, and the planned work moved again.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. WHAT YOU WILL WORK THROUGH -->
+  <section aria-labelledby="modules-title" style="background:#f4f2ec;border-block:1px solid var(--line-soft)">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Course content</p>
+        <h2 id="modules-title">What you will work through</h2>
+        <p class="muted">The course runs about 30 minutes. It is built as four PDF slide decks with speaker notes, so you can read at your own pace, go back to a section, and keep the notes beside your own project.</p>
+      </div>
+
+      <div class="module">
+        <div class="module-head">
+          <span class="module-num" aria-hidden="true">0</span>
+          <div>
+            <h3>Introduction</h3>
+            <p class="module-time">Opening section</p>
+          </div>
+        </div>
+        <p>What the course covers, how the two modules fit together, and the framing that matters: this is education, not professional advice, and no outcome is promised. The introduction sets up the Limerick freelance writer example that runs through the planning module.</p>
+      </div>
+
+      <div class="module">
+        <div class="module-head">
+          <span class="module-num" aria-hidden="true">1</span>
+          <div>
+            <h3>Module 1 — Project planning</h3>
+            <p class="module-time">Roughly 10 minutes of the course</p>
+          </div>
+        </div>
+        <p>Plan a project before the work starts, so the scope, the sequence and the client's part in it are visible on one page.</p>
+        <ul class="topics">
+          <li><span class="tick" aria-hidden="true"></span><span><b>Define deliverables.</b> Write down exactly what the client receives at the end, in plain language, and separate that from the work you do to get there.</span></li>
+          <li><span class="tick" aria-hidden="true"></span><span><b>Break work into steps.</b> Turn the deliverable into phases and tasks small enough to estimate and schedule.</span></li>
+          <li><span class="tick" aria-hidden="true"></span><span><b>Estimate duration with ranges and buffers.</b> Give a low and high figure instead of one confident number, and keep a buffer for the parts you cannot see yet.</span></li>
+          <li><span class="tick" aria-hidden="true"></span><span><b>Identify dependencies.</b> Note what must happen before the next step can move, who owns it, and by when. Logo files before design, approval before build, hosting access before launch.</span></li>
+          <li><span class="tick" aria-hidden="true"></span><span><b>Plan revisions with the client.</b> Agree the number of rounds, what counts as a revision, and a feedback window, before the first draft goes out.</span></li>
+        </ul>
+      </div>
+
+      <div class="module">
+        <div class="module-head">
+          <span class="module-num" aria-hidden="true">2</span>
+          <div>
+            <h3>Module 2 — Time management</h3>
+            <p class="module-time">Roughly 10 minutes of the course</p>
+          </div>
+        </div>
+        <p>Two tools for the day-to-day, plus a weekly structure that holds them together.</p>
+        <ul class="topics">
+          <li><span class="tick" aria-hidden="true"></span><span><b>Pomodoro in practice.</b> Choose one task, work a focused interval, take a short break, repeat, then take a longer break. Common starting points are 25 minutes and 5 minutes; they are starting points, not rules.</span></li>
+          <li><span class="tick" aria-hidden="true"></span><span><b>Pomodoro limits and pitfalls.</b> Why it does not suit every task, what to do when a client call interrupts an interval, and why skipping breaks tends to cost you later focus.</span></li>
+          <li><span class="tick" aria-hidden="true"></span><span><b>The Eisenhower matrix.</b> Sort work by urgent and important into four groups: do now, schedule, delegate or reduce, and drop.</span></li>
+          <li><span class="tick" aria-hidden="true"></span><span><b>Freelancer examples.</b> A same-day fix on a live deadline; portfolio work that matters next quarter; messages that feel urgent but are not important; “research” with no time limit.</span></li>
+          <li><span class="tick" aria-hidden="true"></span><span><b>Combining both in a week.</b> A 20–30 minute planning ritual, tasks sorted through the matrix, scheduled work placed into time blocks, and admin batched into set times.</span></li>
+          <li><span class="tick" aria-hidden="true"></span><span><b>The weekly sketch.</b> Monday planning and top priorities, protected focus blocks, a midweek review when plans slip, and a short Friday review of what moved, what is blocked and what comes next.</span></li>
+        </ul>
+      </div>
+
+      <div class="module">
+        <div class="module-head">
+          <span class="module-num" aria-hidden="true">3</span>
+          <div>
+            <h3>Conclusion</h3>
+            <p class="module-time">Closing section</p>
+          </div>
+        </div>
+        <p>A recap of both modules, how the worksheet ties them together, and a short prompt to apply the plan to one live project rather than a hypothetical one.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. FRAMEWORK AT A GLANCE -->
+  <section aria-labelledby="framework-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">The framework at a glance</p>
+        <h2 id="framework-title">Three diagrams from the course</h2>
+        <p class="muted">These are simplified diagrams of the method, drawn for this page. They are not screenshots of the slide decks; the decks use the same structure with fuller speaker notes.</p>
+      </div>
+
+      <div class="fw-grid">
+        <div class="fw-card">
+          <h3>The project flow</h3>
+          <p class="fw-sub">Module 1, in one line</p>
+          <ol class="flow">
+            <li>Brief</li><li class="sep" aria-hidden="true">→</li>
+            <li>Draft</li><li class="sep" aria-hidden="true">→</li>
+            <li>Feedback</li><li class="sep" aria-hidden="true">→</li>
+            <li>Revisions</li><li class="sep" aria-hidden="true">→</li>
+            <li class="flow-end">Final</li>
+          </ol>
+          <p class="fw-note">Each arrow is a point where a dependency or an approval can hold the project. Naming them in advance is the exercise.</p>
+        </div>
+
+        <div class="fw-card">
+          <h3>Priority matrix</h3>
+          <p class="fw-sub">Module 2, urgent against important</p>
+          <div class="matrix" role="group" aria-label="Eisenhower matrix with four quadrants">
+            <div class="quad is-do">
+              <h4>Urgent + important</h4>
+              <p>Do now. A live deadline breaking.</p>
+            </div>
+            <div class="quad">
+              <h4>Important, not urgent</h4>
+              <p>Schedule it. Portfolio, skill work, planning.</p>
+            </div>
+            <div class="quad">
+              <h4>Urgent, not important</h4>
+              <p>Delegate, reduce or batch. Most incoming messages.</p>
+            </div>
+            <div class="quad">
+              <h4>Neither</h4>
+              <p>Drop it, or set a hard limit on it.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="fw-card">
+          <h3>A week, sketched</h3>
+          <p class="fw-sub">The planning ritual in practice</p>
+          <ul class="week">
+            <li><span class="day">Monday</span><span class="what">Plan the week, pick top priorities, sort the list through the matrix.</span></li>
+            <li><span class="day">Focus days</span><span class="what">One or two protected blocks for project work, Pomodoro if it helps.</span></li>
+            <li><span class="day">Midweek</span><span class="what">Review what slipped. Adjust for feedback and dependencies.</span></li>
+            <li><span class="day">Friday</span><span class="what">What moved, what is blocked, what you schedule next week.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. WHAT'S INCLUDED -->
+  <section id="included" aria-labelledby="included-title" style="background:#f4f2ec;border-block:1px solid var(--line-soft)">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">What's included</p>
+        <h2 id="included-title">Six PDF files in your member area</h2>
+        <p class="muted">Everything is a PDF. You can read it on a phone, a tablet or a laptop, and download it to keep. There is no video and no audio in this product; the teaching lives in the slides and their speaker notes.</p>
+      </div>
+
+      <div class="inc-grid">
+        <div class="inc">
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></span>
+          <div>
+            <h3>Intro slide deck</h3>
+            <p>Opening slides with speaker notes: what the course covers and how the two modules connect.</p>
+            <span class="tag">PDF</span>
+          </div>
+        </div>
+        <div class="inc">
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></span>
+          <div>
+            <h3>Module 1 slide deck — Project planning</h3>
+            <p>Deliverables, steps, estimates with ranges, dependencies and revision rounds, with the Limerick writer example.</p>
+            <span class="tag">PDF</span>
+          </div>
+        </div>
+        <div class="inc">
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></span>
+          <div>
+            <h3>Module 2 slide deck — Time management</h3>
+            <p>Pomodoro, its limits, the Eisenhower matrix with freelancer examples, and the weekly planning ritual.</p>
+            <span class="tag">PDF</span>
+          </div>
+        </div>
+        <div class="inc">
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></span>
+          <div>
+            <h3>Conclusion slide deck</h3>
+            <p>Recap of both modules, the worksheet prompt, and how to keep the routine going.</p>
+            <span class="tag">PDF</span>
+          </div>
+        </div>
+        <div class="inc">
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span>
+          <div>
+            <h3>Project planning worksheet</h3>
+            <p>A fill-in page for one real project: deliverables, steps, estimates, dependencies, revision rounds and a weekly layout.</p>
+            <span class="tag">PDF · printable</span>
+          </div>
+        </div>
+        <div class="inc">
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></span>
+          <div>
+            <h3>One-page summary</h3>
+            <p>The whole method on a single page: the project flow, the matrix, the weekly sketch and the scope reminders.</p>
+            <span class="tag">PDF · printable</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="inc-foot">
+        <p><strong>How delivery works.</strong> Access is granted in the Cakto Members V3 area once your payment is confirmed. Files are available to download from there, so you can keep your own copy. Release is immediate after confirmation, though the confirmation itself depends on the payment method you use at checkout.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. WHO IT IS FOR -->
+  <section aria-labelledby="fit-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Fit</p>
+        <h2 id="fit-title">Who this is for, and who it is not for</h2>
+        <p class="muted">Being clear about this saves everyone time. The course is deliberately small and deliberately practical.</p>
+      </div>
+      <div class="fit-grid">
+        <div class="fit">
+          <h3><span class="pill">Good fit</span></h3>
+          <ul>
+            <li>Freelancers in Ireland running client projects on their own, in any discipline.</li>
+            <li>People who have a live project and want a structure to apply this week, not a theory course.</li>
+            <li>Anyone whose estimates, scope or revision rounds keep slipping and who wants a written method for the next one.</li>
+            <li>Readers who prefer a short document with notes over a long programme with assignments.</li>
+          </ul>
+        </div>
+        <div class="fit is-not">
+          <h3><span class="pill">Not the right fit</span></h3>
+          <ul>
+            <li>Anyone looking for a full project management certification or a formal qualification.</li>
+            <li>Teams wanting shared tooling, templates for a department, or software setup.</li>
+            <li>People who want legal, tax, financial or business advice for their situation.</li>
+            <li>Anyone expecting video lessons or live calls. This product is PDF material only.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. HOW ACCESS WORKS -->
+  <section aria-labelledby="access-title" style="background:#f4f2ec;border-block:1px solid var(--line-soft)">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Access</p>
+        <h2 id="access-title">How access works</h2>
+        <p class="muted">Four steps, no account to create on this page.</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>Checkout on Cakto</h3>
+          <p>The button opens the Cakto checkout for this course. Pay by the methods Cakto shows for your country; the amount is US$ 7 and any applicable tax or fee is displayed there before you confirm.</p>
+        </li>
+        <li>
+          <h3>Payment confirmed</h3>
+          <p>Cakto processes the payment and sends the purchase confirmation to the email address you enter at checkout. Use an address you check.</p>
+        </li>
+        <li>
+          <h3>Cakto Members V3</h3>
+          <p>Your access is created in the Cakto Members V3 area, where the course files live. If the area is not visible straight away, check your spam or junk folder for the access message first.</p>
+        </li>
+        <li>
+          <h3>Download the PDFs</h3>
+          <p>All six files are there to read and download: four slide decks, the worksheet and the one-page summary. Keep a local copy so you are not dependent on the member area later.</p>
+        </li>
+      </ol>
+      <p style="margin-top:1.2rem;font-size:.93rem" class="muted">Access problems after purchase: email <a href="mailto:gameerpedro@gmail.com">gameerpedro@gmail.com</a> with the address you used at checkout.</p>
+    </div>
+  </section>
+
+  <!-- 8. PRICE -->
+  <section id="price" aria-labelledby="price-title">
+    <div class="wrap">
+      <div class="offer">
+        <div class="offer-grid">
+          <div>
+            <p class="eyebrow">The offer</p>
+            <h2 id="price-title">The complete mini course</h2>
+            <p>One purchase covers the whole product: the four slide decks with speaker notes, the worksheet and the one-page summary. Nothing is held back for a later tier.</p>
+            <ul class="offer-list">
+              <li>Introduction deck with speaker notes</li>
+              <li>Module 1 deck: project planning</li>
+              <li>Module 2 deck: time management</li>
+              <li>Conclusion deck</li>
+              <li>Project planning worksheet, printable</li>
+              <li>One-page summary, printable</li>
+            </ul>
+          </div>
+          <div class="offer-box">
+            <div class="price-line">
+              <span class="price">US$ 7</span>
+              <span class="price-note">one payment, USD</span>
+            </div>
+            <p class="tax">Any tax or processing fee that applies in your country is shown at checkout before you confirm.</p>
+            <a class="btn btn-block" href="https://pay.cakto.com.br/pd6neus_1421349" rel="nofollow noopener">Get the mini course <span class="arrow" aria-hidden="true">→</span></a>
+            <p class="after">PDF materials in the Cakto member area.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. OPTIONAL ADD-ONS -->
+  <section aria-labelledby="addons-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Optional extras</p>
+        <h2 id="addons-title">Three add-ons you may see during checkout</h2>
+        <p class="muted">These are separate, optional products in the same checkout flow. They are described here so nothing is a surprise. The main course is complete without any of them, and each one is delivered in its own member area if you choose it.</p>
+      </div>
+      <div class="addon-grid">
+        <div class="addon">
+          <p class="addon-stage">Order bump · US$ 3</p>
+          <div class="addon-top">
+            <h3>Project Planning Templates</h3>
+            <span class="addon-price">US$ 3</span>
+          </div>
+          <p>An editable template pack for scoping projects: a scope page, a brief outline, an estimate sheet and a revision-rounds note, with bracketed example text to replace. HTML files you can print to PDF.</p>
+        </div>
+        <div class="addon">
+          <p class="addon-stage">Upsell · US$ 12</p>
+          <div class="addon-top">
+            <h3>Project Workflow Kit</h3>
+            <span class="addon-price">US$ 12</span>
+          </div>
+          <p>A workflow pack covering the whole client cycle: an onboarding checklist, a project tracker, a feedback log and a close-out review page. HTML files for browser use or printing.</p>
+        </div>
+        <div class="addon">
+          <p class="addon-stage">Downsell · US$ 5</p>
+          <div class="addon-top">
+            <h3>Weekly Freelancer Planner</h3>
+            <span class="addon-price">US$ 5</span>
+          </div>
+          <p>A single weekly planner page: priorities for the week, focus blocks and a simple schedule. One printable HTML file.</p>
+        </div>
+      </div>
+      <div class="addon-note">
+        <p>Optional offers may appear during checkout. The main course is complete on its own.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. FAQ -->
+  <section aria-labelledby="faq-title" style="background:#f4f2ec;border-block:1px solid var(--line-soft)">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Questions</p>
+        <h2 id="faq-title">Frequently asked</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Is there video or audio?</summary>
+          <div class="answer">
+            <p>No. There is no video and no audio in this product. The course is delivered as PDF slide decks with written speaker notes, so the explanation that would normally be spoken is written on the slides and in the notes beside them.</p>
+          </div>
+        </details>
+        <details>
+          <summary>How long does the course take?</summary>
+          <div class="answer">
+            <p>The material is designed for about 30 minutes of study. That covers reading the four decks and their notes. Applying the worksheet to a real project takes longer, and that part is yours to schedule.</p>
+          </div>
+        </details>
+        <details>
+          <summary>How do I get access after paying?</summary>
+          <div class="answer">
+            <p>Access is created in the Cakto Members V3 area once Cakto confirms your payment. The confirmation and access message go to the email address you enter at checkout. If nothing arrives, check spam or junk, then email <a href="mailto:gameerpedro@gmail.com">gameerpedro@gmail.com</a> from that address.</p>
+          </div>
+        </details>
+        <details>
+          <summary>What files do I actually receive?</summary>
+          <div class="answer">
+            <p>Six PDFs: the introduction deck, the Module 1 project planning deck, the Module 2 time management deck, the conclusion deck, the project planning worksheet and the one-page summary. All are downloadable, and the worksheet and summary are laid out to print if you prefer paper.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Can I get help if something goes wrong?</summary>
+          <div class="answer">
+            <p>Yes. Support is by email at <a href="mailto:gameerpedro@gmail.com">gameerpedro@gmail.com</a>. Include the email address you used at checkout and a short description of the problem. Reply times depend on volume; no specific response time is promised here.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Will the materials be updated later?</summary>
+          <div class="answer">
+            <p>No update schedule is promised. You receive the material as published at the time of your purchase. If a future edition is released, it would be announced separately; nothing on this page commits to free future versions.</p>
+          </div>
+        </details>
+        <details>
+          <summary>What is the refund policy?</summary>
+          <div class="answer">
+            <p>Refunds and cancellations follow the seller's published policy and the checkout provider's terms at the time of purchase. Contact <a href="mailto:gameerpedro@gmail.com">gameerpedro@gmail.com</a> before purchase if you need the current policy.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Is this professional advice?</summary>
+          <div class="answer">
+            <p>No. This is educational material. It does not provide legal, tax, financial, accounting or business advice, and it is not a substitute for advice about your own circumstances in Ireland or elsewhere. Examples are illustrative only.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Does it work on a phone?</summary>
+          <div class="answer">
+            <p>The PDFs are standard documents and open in any PDF reader, including the default one on a phone or tablet. The worksheet prints best on A4, but it is readable on screen as well.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. CLOSING CTA -->
+  <section class="section-tight" aria-labelledby="close-title">
+    <div class="wrap" style="max-width:44rem;text-align:center">
+      <h2 id="close-title" style="margin-bottom:.5rem">Start with the project you already have open</h2>
+      <p class="muted" style="margin-bottom:1.4rem">Thirty minutes of reading, one worksheet, and a plan you can use on the next brief that lands.</p>
+      <p style="margin-bottom:.6rem">
+        <a class="btn" href="https://pay.cakto.com.br/pd6neus_1421349" rel="nofollow noopener">Get the mini course for US$ 7 <span class="arrow" aria-hidden="true">→</span></a>
+      </p>
+      <p class="microcopy" style="margin-inline:auto">One payment. PDF materials in the Cakto member area.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h2>IE Freelancer Tools</h2>
+        <p style="margin-bottom:.5rem">Educational materials for freelancers working in Ireland. The producer of this course is IE Freelancer Tools.</p>
+        <p style="margin:0">Support: <a href="mailto:gameerpedro@gmail.com">gameerpedro@gmail.com</a></p>
+      </div>
+      <div>
+        <h2>On this page</h2>
+        <ul>
+          <li><a href="#included">What's included</a></li>
+          <li><a href="#price">Price and offer</a></li>
+          <li><a href="#faq-title">Questions</a></li>
+          <li><a href="https://pay.cakto.com.br/pd6neus_1421349" rel="nofollow noopener">Checkout</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Legal</h2>
+        <ul>
+          <li>Terms: <a href="terms.html">Terms of Sale</a></li>
+          <li>Privacy: <a href="privacy.html">Privacy Notice</a></li>
+          <li>Refunds: <a href="refund.html">Refund Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <p><strong>Educational content only.</strong> This course does not provide legal, tax, financial, accounting or business advice. Examples are illustrative; apply them to your own situation in Ireland as appropriate. No income, client, productivity or other outcome is promised.</p>
+      <p>Prices are in US dollars. Payment is a single charge. Any tax or processing fee is shown at checkout. Delivery is through Cakto Members V3 after payment confirmation.</p>
+      <p>© IE Freelancer Tools. Course materials are for the purchaser's own use.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- UTM propagation: carries campaign parameters from this page into the checkout URL.
+     Inline, no external dependency, no cookie, no personal data read. -->
+<script>
+(function () {
+  var keys = ["utm_source","utm_medium","utm_campaign","utm_content","utm_term"];
+  var params = new URLSearchParams(window.location.search);
+  var qs = [];
+  keys.forEach(function (k) {
+    var v = params.get(k);
+    if (v) qs.push(k + "=" + encodeURIComponent(v));
+  });
+  if (!qs.length) return;
+  var suffix = qs.join("&");
+  var links = document.querySelectorAll('a[href*="pay.cakto.com.br"]');
+  for (var i = 0; i < links.length; i++) {
+    var a = links[i];
+    var href = a.getAttribute("href");
+    if (!href || href.indexOf("utm_source=") !== -1) continue;
+    a.setAttribute("href", href + (href.indexOf("?") > -1 ? "&" : "?") + suffix);
+  }
+})();
+</script>
+</body>
+</html>
